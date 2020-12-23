@@ -6,5 +6,5 @@
 - [x] 이것이 취업을 위한 코딩테스트다
   - Chapter 11 - Greedy
   - Chapter 14 - Sorting
-- [ ] 이력 사항 정리
+- [x] 이력 사항 정리
 </details>
