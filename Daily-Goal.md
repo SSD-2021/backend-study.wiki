@@ -1,5 +1,5 @@
 <details>
-    <summary>2020.01.03</summary>
+    <summary>2021.01.08</summary>
 
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
 
@@ -9,22 +9,15 @@
 </details>
 
 <details>
-    <summary>2020.12.31</summary>
-
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-
-- 이것이 취업을 위한 코딩테스트다
-  - [ ] Chapter 16 - Dynamic Programming
-</details>
-
-<details>
-    <summary>2020.12.30</summary>
+    <summary>2021.01.03</summary>
 
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
 
 - 이것이 취업을 위한 코딩테스트다
   - [ ] Chapter 13 - DFS/BFS
   - [ ] Chapter 15 - Binary Search
+  - [ ] Chapter 16 - Dynamic Programming  
+  - [ ] 학습 내용 정리 & 복기
 </details>
 
 <details>
