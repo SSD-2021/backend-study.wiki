@@ -1,4 +1,13 @@
 <details>
+    <summary>2021.01.22</summary>
+
+<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
+
+- 백준/BOJ
+  - [ ] Class 3
+</details>
+
+<details>
     <summary>2021.01.08</summary>
 
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
