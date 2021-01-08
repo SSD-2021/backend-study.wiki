@@ -4,8 +4,8 @@
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
 
 - 이것이 취업을 위한 코딩테스트다
-  - [ ] Chapter 17 - Shortest Path
-  - [ ] Chapter 18 - Graph
+  - [x] Chapter 17 - Shortest Path
+  - [x] Chapter 18 - Graph
 </details>
 
 <details>
@@ -14,9 +14,9 @@
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
 
 - 이것이 취업을 위한 코딩테스트다
-  - [ ] Chapter 13 - DFS/BFS
-  - [ ] Chapter 15 - Binary Search
-  - [ ] Chapter 16 - Dynamic Programming  
+  - [x] Chapter 13 - DFS/BFS
+  - [x] Chapter 15 - Binary Search
+  - [x] Chapter 16 - Dynamic Programming  
   - [ ] 학습 내용 정리 & 복기
 </details>
 
